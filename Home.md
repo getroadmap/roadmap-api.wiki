@@ -1,1 +1,1 @@
-Welcome to the roadmap-api public beta wiki!
+Welcome to the roadmap-api public beta wiki!  During the beta period, please [email]("mailto:support@ppmroadmap.com?Subject=Request API token") us to request an API token.  You will be able to self-manage API tokens (create, regenerate) when we're out of beta.  Tokens used during the beta will continue to be valid after the beta.
