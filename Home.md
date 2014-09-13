@@ -1,14 +1,32 @@
-This is the home page for Roadmap's API - which gives you programmatic access to your [Roadmap](http://www.ppmroadmap.com) account data.
+This is the home page for Roadmap's API - which provides programmatic access to your [Roadmap](http://www.ppmroadmap.com) account data.
 
-The API is in **public beta**.  Early-adopters can request an API token and begin to learn/exercise the API.
+The API is in **public beta** and is presently at **v1.1**.  Early-adopters can begin to learn and exercise the API.
 
-### Obtaining an API token
+### Enabling the API
 
-Roadmap's API requires an API token for authentication. If you're a Roadmap user with a Roadmap login, you can obtain an API token that allows you to authenticate to the API. Please go to [Roadmap Support](https://ppmroadmap.uservoice.com) and click **Contact support** (below the search field) to request your token. (After the beta period, you will be able to self-manage tokens.)
+The API must be enabled before it can be used.  It is enabled within Roadmap as follows:
+* (Requires admin privilege)
+* Go to [Settings > Third Party Connections](https://app.ppmroadmap.com/ThirdPartyConnections.aspx)
+* Click the *Enable API* button
+
+![](https://app.ppmroadmap.com/app_themes/uservoiceimages/api-wiki-enable-api.png)
+
+### Obtaining an identity token
+
+Once the API is enabled, Roadmap users can obtain an identity token.
+
+Roadmap's API requires this token for authentication. The API will authenticate the user and run on behalf of the user (and according to their privileges).
+
+Obtain a token within Roadmap as follows:
+* Go to your [Account](https://app.ppmroadmap.com/Account.aspx) page
+* Under the **Roadmap Identity Token** heading, click *show token*
+* (The token can be copied/pasted)
+
+![](https://app.ppmroadmap.com/app_themes/uservoiceimages/api-wiki-identity-token.png)
 
 ### API authentication using your token
 
-Roadmap's API uses **Basic Authentication** over SSL.
+Now we get a tad more technical. Roadmap's API uses **Basic Authentication** over SSL.
 
 For each API request, an HTTP "Authorization" header must be passed-in. It will look something like this:
 
