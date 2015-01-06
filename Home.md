@@ -48,4 +48,4 @@ Let's say your API token is "A1B2C3", and that you're going to use "P" as your p
 
 ### To report API issues
 
-Use [issues](https://github.com/getroadmap/roadmap-api/issues) to report bugs, etc (GitHub account required).
+Use [issues](https://github.com/getroadmap/roadmap-api/issues) to report bugs, etc, (free) GitHub user account required.
