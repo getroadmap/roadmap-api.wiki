@@ -1,6 +1,6 @@
 This is the home page for Roadmap's API - which provides programmatic access to your [Roadmap](http://www.ppmroadmap.com) account data.
 
-The API is in **public beta** and is presently at **v1.1**.  Early-adopters can begin to learn and exercise the API.
+The API is in **public beta** and is presently at **v1.2**.  Early-adopters can begin to learn and exercise the API.
 
 ### Enabling the API
 
